@@ -8,7 +8,7 @@ This is not a list of agents. If you want frameworks for building agents, [aweso
 
 I keep the scope narrow. A project belongs here if it helps you observe an agent, test it, constrain what it can do, run many of them, meter their usage or recover when they fail. Every entry links to a public repository, and every link is checked by CI on each push and by a weekly review job.
 
-**89 entries across 8 sections. All links resolved when this version was published.**
+**90 entries across 8 sections. All links resolved when this version was published.**
 
 ## Contents
 
@@ -18,7 +18,7 @@ I keep the scope narrow. A project belongs here if it helps you observe an agent
 - [Sandboxes and permissions](#sandboxes-and-permissions) (13)
 - [MCP security and gateways](#mcp-security-and-gateways) (13)
 - [Fleet management and orchestration](#fleet-management-and-orchestration) (11)
-- [Cost and usage tracking](#cost-and-usage-tracking) (7)
+- [Cost and usage tracking](#cost-and-usage-tracking) (8)
 - [Incident response](#incident-response) (10)
 - [What belongs here](#what-belongs-here)
 - [Maintained by](#maintained-by)
@@ -132,6 +132,7 @@ One agent is a process. A fleet is a scheduling, scaling and state problem. Thes
 Token spend is easy to create and hard to attribute. These projects meter, route and cap model usage.
 
 - [Bifrost](https://github.com/maximhq/bifrost) - High-throughput AI gateway with provider failover, semantic caching and budget controls across 20+ providers.
+- [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted model gateway that caps spend per project or key and logs token use and cost for each request.
 - [Kong AI Gateway](https://github.com/Kong/kong) - Kong Gateway plus AI plugins for multi-provider proxying, token-based rate limits and spend controls.
 - [Lago](https://github.com/getlago/lago) - Usage-based billing API that meters events, applies plans and produces invoices, usable for per-token or per-run pricing.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Proxy and Python SDK for 100+ model APIs with virtual keys, budgets, spend logs and fallback routing.
