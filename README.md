@@ -8,7 +8,7 @@ This is not a list of agents. If you want frameworks for building agents, [aweso
 
 I keep the scope narrow. A project belongs here if it helps you observe an agent, test it, constrain what it can do, run many of them, meter their usage or recover when they fail. Every entry links to a public repository, and every link is checked by CI on each push and by a weekly review job.
 
-**89 entries across 8 sections. All links resolved when this version was published.**
+**90 entries across 8 sections. All links resolved when this version was published.**
 
 ## Contents
 
@@ -124,6 +124,7 @@ One agent is a process. A fleet is a scheduling, scaling and state problem. Thes
 - [KubeRay](https://github.com/kuberay-project/kuberay) - Operator for running Ray clusters on Kubernetes, including Ray Serve deployments for agent backends.
 - [llm-d](https://github.com/llm-d/llm-d) - Kubernetes inference stack with prefix-aware routing and KV-cache management for serving models across many nodes.
 - [Prefect](https://github.com/PrefectHQ/prefect) - Python workflow orchestrator with retries, scheduling and observability for long-running data and agent jobs.
+- [ProPR](https://github.com/integry/propr) - Runs a self-hosted fleet of coding agents across parallel tasks, isolating each run in a Docker container and Git worktree and tracking GitHub issues through reviewable pull requests.
 - [Temporal](https://github.com/temporalio/temporal) - Durable execution service for long-running workflows, useful when agent runs must survive restarts and human waits.
 - [Windmill](https://github.com/windmill-labs/windmill) - Self-hosted platform that turns scripts into scheduled workflows and internal UIs, with an execution log per run.
 
