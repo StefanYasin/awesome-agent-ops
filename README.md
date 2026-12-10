@@ -8,7 +8,7 @@ This is not a list of agents. If you want frameworks for building agents, [aweso
 
 I keep the scope narrow. A project belongs here if it helps you observe an agent, test it, constrain what it can do, run many of them, meter their usage or recover when they fail. Every entry links to a public repository, and every link is checked by CI on each push and by a weekly review job.
 
-**89 entries across 8 sections. All links resolved when this version was published.**
+**90 entries across 8 sections. All links resolved when this version was published.**
 
 ## Contents
 
@@ -138,6 +138,7 @@ Token spend is easy to create and hard to attribute. These projects meter, route
 - [OpenMeter](https://github.com/openmeterio/openmeter) - Event metering backend that aggregates usage in real time and feeds it into billing or quota systems.
 - [Portkey Gateway](https://github.com/Portkey-AI/gateway) - AI gateway with routing, caching, guardrails and request-level cost analytics across providers.
 - [TokenCost](https://github.com/AgentOps-AI/tokencost) - Small library for estimating token costs across hundreds of models, handy inside evals and budget checks.
+- [Work Address](https://github.com/work-address/dashboard) - Records session duration for supported coding agents and reports it separately from human project hours.
 
 ## Incident response
 
