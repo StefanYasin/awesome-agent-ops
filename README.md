@@ -8,7 +8,7 @@ This is not a list of agents. If you want frameworks for building agents, [aweso
 
 I keep the scope narrow. A project belongs here if it helps you observe an agent, test it, constrain what it can do, run many of them, meter their usage or recover when they fail. Every entry links to a public repository, and every link is checked by CI on each push and by a weekly review job.
 
-**89 entries across 8 sections. All links resolved when this version was published.**
+**90 entries across 8 sections. All links resolved when this version was published.**
 
 ## Contents
 
@@ -35,6 +35,7 @@ You cannot debug an agent from a chat transcript. These projects capture spans, 
 - [Langfuse](https://github.com/langfuse/langfuse) - Self-hostable tracing, prompt versioning and evaluation for LLM apps, with per-span cost and latency breakdowns.
 - [LangSmith Python SDK](https://github.com/langchain-ai/langsmith-python) - Official client for LangSmith's hosted tracing and evaluation service, including run trees and dataset experiments.
 - [Langtrace](https://github.com/Scale3-Labs/langtrace) - OpenTelemetry-native tracing for LLM calls and agent steps, with a self-hosted collector and dashboard.
+- [llmtap](https://github.com/AshishAgrawal101/llmtap) - Compares successive agent requests to show where the prompt changed and which MCP tools moved when cache reads dropped.
 - [Ollama Watch](https://github.com/StefanYasin/ollama-watch) - Samples a local Ollama daemon on a timer, stores model residency and VRAM history in SQLite, then renders digests and a self-refreshing page.
 - [OpenLIT](https://github.com/openlit/openlit) - OpenTelemetry-native instrumentation and a self-hosted dashboard for tracing, cost and evaluation of LLM and agent workloads.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry instrumentation for LLM frameworks and vector stores, so traces land in whatever backend you already run.
