@@ -8,7 +8,7 @@ This is not a list of agents. If you want frameworks for building agents, [aweso
 
 I keep the scope narrow. A project belongs here if it helps you observe an agent, test it, constrain what it can do, run many of them, meter their usage or recover when they fail. Every entry links to a public repository, and every link is checked by CI on each push and by a weekly review job.
 
-**87 entries across 8 sections. All links resolved when this version was published.**
+**88 entries across 8 sections. All links resolved when this version was published.**
 
 ## Contents
 
@@ -92,6 +92,7 @@ Assume the model will eventually run the wrong command. These projects limit the
 - [nsjail](https://github.com/google/nsjail) - Linux process jail that combines namespaces, cgroups, rlimits and seccomp filters to contain a single command.
 - [Open Policy Agent](https://github.com/open-policy-agent/opa) - General-purpose policy engine using Rego, commonly placed in front of tool calls and infrastructure APIs to enforce rules.
 - [OpenFGA](https://github.com/openfga/openfga) - Zanzibar-style authorization service for modeling per-user and per-agent permissions over shared resources.
+- [trstctl](https://github.com/ctlplne/trstctl) - Checks delegated permissions before issuing short-lived agent credentials and rejects a request that exceeds its parent’s scope.
 
 ## MCP security and gateways
 
