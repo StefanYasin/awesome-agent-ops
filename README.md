@@ -8,7 +8,7 @@ This is not a list of agents. If you want frameworks for building agents, [aweso
 
 I keep the scope narrow. A project belongs here if it helps you observe an agent, test it, constrain what it can do, run many of them, meter their usage or recover when they fail. Every entry links to a public repository, and every link is checked by CI on each push and by a weekly review job.
 
-**89 entries across 8 sections. All links resolved when this version was published.**
+**88 entries across 8 sections. All links resolved when this version was published.**
 
 ## Contents
 
@@ -16,7 +16,7 @@ I keep the scope narrow. A project belongs here if it helps you observe an agent
 - [Evaluation and testing](#evaluation-and-testing) (13)
 - [Guardrails and safety](#guardrails-and-safety) (11)
 - [Sandboxes and permissions](#sandboxes-and-permissions) (13)
-- [MCP security and gateways](#mcp-security-and-gateways) (12)
+- [MCP security and gateways](#mcp-security-and-gateways) (11)
 - [Fleet management and orchestration](#fleet-management-and-orchestration) (11)
 - [Cost and usage tracking](#cost-and-usage-tracking) (7)
 - [Incident response](#incident-response) (10)
@@ -99,7 +99,6 @@ Assume the model will eventually run the wrong command. These projects limit the
 MCP gave agents a standard way to reach tools, and a standard way to inherit too much access. These servers, proxies and scanners put a boundary around that surface.
 
 - [Agent Gateway](https://github.com/agentgateway/agentgateway) - Rust proxy for agent and MCP traffic, with Kubernetes-native config, auth and per-tool routing.
-- [Docker MCP Gateway](https://github.com/docker/mcp-gateway) - Docker CLI plugin that runs MCP servers as containers and exposes a single managed endpoint to clients.
 - [IBM ContextForge](https://github.com/IBM/mcp-context-forge) - Registry and proxy that federates MCP, A2A and REST APIs behind one governed endpoint with OTel tracing.
 - [MCP Firewall](https://github.com/StefanYasin/mcp-firewall) - Sits in the stdio path between client and server, enforcing a YAML allowlist, per-server call limits and an append-only JSONL record of tool traffic.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) - Browser-based debugger for MCP servers: list tools and resources, call them, and inspect the raw protocol traffic.
