@@ -8,12 +8,12 @@ This is not a list of agents. If you want frameworks for building agents, [aweso
 
 I keep the scope narrow. A project belongs here if it helps you observe an agent, test it, constrain what it can do, run many of them, meter their usage or recover when they fail. Every entry links to a public repository, and every link is checked by CI on each push and by a weekly review job.
 
-**87 entries across 8 sections. All links resolved when this version was published.**
+**88 entries across 8 sections. All links resolved when this version was published.**
 
 ## Contents
 
 - [Observability and tracing](#observability-and-tracing) (12)
-- [Evaluation and testing](#evaluation-and-testing) (13)
+- [Evaluation and testing](#evaluation-and-testing) (14)
 - [Guardrails and safety](#guardrails-and-safety) (10)
 - [Sandboxes and permissions](#sandboxes-and-permissions) (13)
 - [MCP security and gateways](#mcp-security-and-gateways) (11)
@@ -59,6 +59,7 @@ Evals are the regression tests of an agent. The tools here range from prompt ass
 - [tau-bench](https://github.com/sierra-research/tau-bench) - Benchmark for tool-using agents in customer service scenarios, scoring task success against simulated users.
 - [Terminal-Bench](https://github.com/harbor-framework/terminal-bench-1) - Containerized benchmark of terminal tasks that tests whether an agent can operate a shell end to end.
 - [TruLens](https://github.com/truera/trulens) - Adds scored feedback functions and comparison dashboards on top of recorded LLM and agent traces.
+- [Winnilab](https://github.com/ArielSmoliar/Winnilab) - Open-source agent reliability testing with simulated tool failures, virtual-time replay, service-state verification, and CI regression checks.
 
 ## Guardrails and safety
 
