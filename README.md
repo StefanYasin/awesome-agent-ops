@@ -8,14 +8,14 @@ This is not a list of agents. If you want frameworks for building agents, [aweso
 
 I keep the scope narrow. A project belongs here if it helps you observe an agent, test it, constrain what it can do, run many of them, meter their usage or recover when they fail. Every entry links to a public repository, and every link is checked by CI on each push and by a weekly review job.
 
-**87 entries across 8 sections. All links resolved when this version was published.**
+**88 entries across 8 sections. All links resolved when this version was published.**
 
 ## Contents
 
 - [Observability and tracing](#observability-and-tracing) (12)
 - [Evaluation and testing](#evaluation-and-testing) (13)
 - [Guardrails and safety](#guardrails-and-safety) (10)
-- [Sandboxes and permissions](#sandboxes-and-permissions) (13)
+- [Sandboxes and permissions](#sandboxes-and-permissions) (14)
 - [MCP security and gateways](#mcp-security-and-gateways) (11)
 - [Fleet management and orchestration](#fleet-management-and-orchestration) (11)
 - [Cost and usage tracking](#cost-and-usage-tracking) (7)
@@ -87,6 +87,7 @@ Assume the model will eventually run the wrong command. These projects limit the
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - MicroVM monitor from AWS that gives each workload a lightweight kernel boundary, the base under many code sandboxes.
 - [gVisor](https://github.com/google/gvisor) - User-space application kernel that intercepts syscalls, adding a strong isolation layer around containerized agent code.
 - [Kata Containers](https://github.com/kata-containers/kata-containers) - Container runtime that places each pod inside a lightweight VM, trading a little speed for a harder boundary.
+- [LibreSBX](https://github.com/lirazsiri/libresbx) - Runs a coding agent on a copy of a Git repository in a local microVM and fetches its commits as remote branches for review.
 - [LLM Sandbox](https://github.com/vndee/llm-sandbox) - Python library that runs generated code in a disposable container with limits on time, memory and network.
 - [Microsandbox](https://github.com/superradcompany/microsandbox) - Local-first microVM runtime with a small API for starting isolated agent workspaces on a laptop or server.
 - [nsjail](https://github.com/google/nsjail) - Linux process jail that combines namespaces, cgroups, rlimits and seccomp filters to contain a single command.
