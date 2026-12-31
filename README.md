@@ -8,7 +8,7 @@ This is not a list of agents. If you want frameworks for building agents, [aweso
 
 I keep the scope narrow. A project belongs here if it helps you observe an agent, test it, constrain what it can do, run many of them, meter their usage or recover when they fail. Every entry links to a public repository, and every link is checked by CI on each push and by a weekly review job.
 
-**87 entries across 8 sections. All links resolved when this version was published.**
+**88 entries across 8 sections. All links resolved when this version was published.**
 
 ## Contents
 
@@ -17,7 +17,7 @@ I keep the scope narrow. A project belongs here if it helps you observe an agent
 - [Guardrails and safety](#guardrails-and-safety) (10)
 - [Sandboxes and permissions](#sandboxes-and-permissions) (13)
 - [MCP security and gateways](#mcp-security-and-gateways) (11)
-- [Fleet management and orchestration](#fleet-management-and-orchestration) (11)
+- [Fleet management and orchestration](#fleet-management-and-orchestration) (12)
 - [Cost and usage tracking](#cost-and-usage-tracking) (7)
 - [Incident response](#incident-response) (10)
 - [What belongs here](#what-belongs-here)
@@ -113,6 +113,7 @@ MCP gave agents a standard way to reach tools, and a standard way to inherit too
 
 One agent is a process. A fleet is a scheduling, scaling and state problem. These tools handle the plumbing.
 
+- [Agent Ops Dashboard](https://github.com/VinogradovVadim/agent-ops-dashboard) - Local dashboard for reported agent slot occupancy, queues, pending operator decisions and confirmed checkpoints across projects.
 - [AgentPulse](https://github.com/StefanYasin/agentpulse) - Turns the scheduler's jobs.json into a read-only status board with failure streaks, stale next-run timestamps and gateway heartbeat age.
 - [Argo Workflows](https://github.com/argoproj/argo-workflows) - Kubernetes-native workflow engine for DAGs and steps, often used to schedule batch agent jobs and evaluation runs.
 - [Dynamo](https://github.com/ai-dynamo/dynamo) - Orchestrates multi-node inference across vLLM, SGLang and TensorRT-LLM, adding routing and KV-cache aware scheduling above the engines.
